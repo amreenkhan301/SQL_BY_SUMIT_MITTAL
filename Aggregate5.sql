@@ -1,3 +1,6 @@
+/* Aggregation in SQL is the process of performing a calculation on a set of values and returning a single, summary value. 
+This is accomplished using aggregate functions, which are often used in conjunction with the GROUP BY clause to summarize data within specific categories. */
+
 create database Aggregate5;
 use Aggregate5;
 create table gg(
